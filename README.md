@@ -2,9 +2,7 @@
 
 # 于丰源
 
-**企业园区网 · 网络自动化**
-
-网络工程大三在读 ｜ 找网络工程 / 网络运维实习
+网络工程大三在读 ｜ 找网络工程 / IT运维实习
 
 [邮箱](mailto:youfull@163.com) ｜ [GitHub](https://github.com/fengyuan404) ｜ [ShutterMap 在线体验](https://shuttermap.formyshot.icu) ｜ [ClipView](https://clipview.pages.dev/)
 
@@ -24,7 +22,7 @@
 
 ### [enterprise-network-lab](https://github.com/fengyuan404/enterprise-network-lab) — 双核心冗余企业园区网
 
-在华为 eNSP 上完整落地的中型园区网：5 个业务部门 + 独立服务器区，15 台设备（S3700 ×3 接入 · S5700 ×2 核心 · AR2240 出口）。
+在华为 eNSP 上完整落地的中型园区网：5 个业务部门 + 独立服务器区，7 台网络设备及终端组成的 15 台设备拓扑。
 
 **技术难点**：MSTP 与 VRRP 的联动——按 VLAN 划分 MSTP 实例，让双核心既互为备份又分担负载，任一核心或任一条上行断开，业务都不中断。为此逐个场景做了断链、断核心、断聚合的验证并留了记录。
 
@@ -32,7 +30,7 @@
 
 `eNSP` · `MSTP` · `VRRP` · `LACP` · `OSPF` · `ACL / NAT` · `DHCP`
 
-### [ShutterMap](https://shuttermap.formyshot.icu) — 摄影机位工作台（已上线）
+### [ShutterMap](https://shuttermap.formyshot.icu) — 摄影机位工作台（已部署上线并持续维护）
 
 自部署的全栈 TypeScript 应用，跑在腾讯云 VPS（Ubuntu 24.04）上，从部署到日常维护都由自己完成。
 
