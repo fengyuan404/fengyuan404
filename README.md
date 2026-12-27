@@ -2,7 +2,7 @@
 
 # 于丰源
 
-网络工程大三在读 ｜ 找网络工程 / IT运维实习
+网络工程 / 自动化运维
 
 [邮箱](mailto:youfull@163.com) ｜ [GitHub](https://github.com/fengyuan404) ｜ [ShutterMap 在线体验](https://shuttermap.formyshot.icu) ｜ [ClipView](https://clipview.pages.dev/)
 
