@@ -4,7 +4,7 @@
 
 网络工程 / 自动化运维
 
-[邮箱](mailto:youfull@163.com) ｜ [GitHub](https://github.com/fengyuan404) ｜ [ShutterMap](https://shuttermap.formyshot.icu) ｜ [ClipView](https://clipview.pages.dev/)
+[邮箱](mailto:youfull@163.com) ｜ [ShutterMap](https://shuttermap.formyshot.icu) ｜ [ClipView](https://clipview.pages.dev/)
 
 </div>
 
