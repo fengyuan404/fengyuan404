@@ -43,7 +43,7 @@
 | --- | --- | --- |
 | [AllMyToken](https://github.com/fengyuan404/AllMyToken) | AI 编码平台的 Token 用量台账：归一化、去重、摆脱平台保留期 | Python · SQLite · CLI |
 | [winaero-tweaker-zh](https://github.com/fengyuan404/winaero-tweaker-zh) ⭐10 | Windows 工具简体中文界面，1640 条人工翻译；原程序经 ConfuserEx 加固，改为运行时内存替换，不修改原版任何字节 | C# · .NET |
-| [alaya-course-selection](https://github.com/fengyuan404/alaya-course-selection) | 选课系统后端，悲观锁防超选，含 E-R 图与 API 文档 | Java 17 · Spring Boot 3 |
+| [life_event_service](https://github.com/fengyuan404/life_event_service) | 殡葬服务机构后台：墓穴资源、租赁、缴费与祭扫预约全流程，三角色分权 | Vue 3 · Spring Boot 3 · MyBatis-Plus · MySQL 8 |
 
 ## 技术栈
 
